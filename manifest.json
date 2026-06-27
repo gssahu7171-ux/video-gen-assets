@@ -1,0 +1,116 @@
+{
+  "version": "1.0.0",
+  "generatedAt": "2026-06-27T00:00:00Z",
+  "assets": [
+    {
+      "assetId": "bg-gradient-blue",
+      "name": "Blue Gradient Background",
+      "type": "background",
+      "path": "images/bg-gradient-blue.jpg",
+      "tags": ["background", "blue", "gradient", "calm", "professional"],
+      "format": "jpg",
+      "dimensions": { "width": 1920, "height": 1080 },
+      "license": "CC0"
+    },
+    {
+      "assetId": "bg-gradient-purple",
+      "name": "Purple Gradient Background",
+      "type": "background",
+      "path": "images/bg-gradient-purple.jpg",
+      "tags": ["background", "purple", "gradient", "energetic", "modern"],
+      "format": "jpg",
+      "dimensions": { "width": 1920, "height": 1080 },
+      "license": "CC0"
+    },
+    {
+      "assetId": "bg-sunset",
+      "name": "Sunset Sky",
+      "type": "background",
+      "path": "images/bg-sunset.jpg",
+      "tags": ["background", "sunset", "sky", "warm", "cinematic", "nature", "yoga", "wellness", "calm"],
+      "format": "jpg",
+      "dimensions": { "width": 1920, "height": 1080 },
+      "license": "CC0"
+    },
+    {
+      "assetId": "bg-mountains",
+      "name": "Mountain Landscape",
+      "type": "background",
+      "path": "images/bg-mountains.jpg",
+      "tags": ["background", "mountain", "nature", "landscape", "cinematic"],
+      "format": "jpg",
+      "dimensions": { "width": 1920, "height": 1080 },
+      "license": "CC0"
+    },
+    {
+      "assetId": "bg-ocean",
+      "name": "Ocean Waves",
+      "type": "background",
+      "path": "images/bg-ocean.jpg",
+      "tags": ["background", "ocean", "water", "waves", "calm", "nature"],
+      "format": "jpg",
+      "dimensions": { "width": 1920, "height": 1080 },
+      "license": "CC0"
+    },
+    {
+      "assetId": "bg-tech-dark",
+      "name": "Dark Tech Background",
+      "type": "background",
+      "path": "images/bg-tech-dark.jpg",
+      "tags": ["background", "tech", "dark", "futuristic", "product", "modern", "wireless", "earbud", "electronics"],
+      "format": "jpg",
+      "dimensions": { "width": 1920, "height": 1080 },
+      "license": "CC0"
+    },
+    {
+      "assetId": "bg-studio-white",
+      "name": "Clean White Studio",
+      "type": "background",
+      "path": "images/bg-studio-white.jpg",
+      "tags": ["background", "white", "studio", "product", "minimal", "clean"],
+      "format": "jpg",
+      "dimensions": { "width": 1920, "height": 1080 },
+      "license": "CC0"
+    },
+    {
+      "assetId": "music-upbeat",
+      "name": "Upbeat Energetic Music",
+      "type": "audio",
+      "path": "audio/music-upbeat.mp3",
+      "tags": ["music", "upbeat", "energetic", "happy", "background"],
+      "format": "mp3",
+      "duration": 30,
+      "license": "CC0"
+    },
+    {
+      "assetId": "music-calm",
+      "name": "Calm Ambient Music",
+      "type": "audio",
+      "path": "audio/music-calm.mp3",
+      "tags": ["music", "calm", "ambient", "relaxing", "background", "yoga", "wellness", "meditation"],
+      "format": "mp3",
+      "duration": 60,
+      "license": "CC0"
+    },
+    {
+      "assetId": "music-cinematic",
+      "name": "Cinematic Orchestral Music",
+      "type": "audio",
+      "path": "audio/music-cinematic.mp3",
+      "tags": ["music", "cinematic", "orchestral", "epic", "dramatic"],
+      "format": "mp3",
+      "duration": 45,
+      "license": "CC0"
+    },
+    {
+      "assetId": "sfx-whoosh",
+      "name": "Whoosh Transition",
+      "type": "audio",
+      "path": "audio/sfx-whoosh.mp3",
+      "tags": ["sfx", "whoosh", "transition"],
+      "format": "mp3",
+      "duration": 1,
+      "license": "CC0"
+    }
+  ]
+}
